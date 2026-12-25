@@ -44,6 +44,7 @@
 
 ### 🚀 Projects
 
+- 🏛️ **[Marcus Mode](https://marcusmode.app)** — A Stoic app blocker for iPhone and Android. Before you open a distracting app, Marcus Aurelius asks why.
 - 🧠 **[PetekMind](https://petekmind.com/)** — Private AI that runs on your own computer and works from your phone and laptop. No cloud, no tracking.
 - 💼 **[UniKariyerim](https://unikariyerim.com/)** — Job, internship, and event listings for university students across Turkey. Employers post for free.
 - ⚔️ **[GitArena](https://gitarena.dev/)** — Fight with commits. Compare GitHub stats. Climb the leaderboard.
